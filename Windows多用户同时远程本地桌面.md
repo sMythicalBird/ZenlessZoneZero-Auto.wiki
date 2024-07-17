@@ -1,4 +1,3 @@
-
 ## 创建新用户
 
 > 如果已经有其他用户，这一步可以跳过
@@ -46,7 +45,7 @@
 
 ## 安装`RDPWrap`补丁
 
-下载地址：[[Releases · stascorp/rdpwrap (github.com)](https://github.com/stascorp/rdpwrap/releases)](https://github.com/stascorp/rdpwrap/releases)
+下载地址：[Releases · stascorp/rdpwrap (github.com)](https://github.com/stascorp/rdpwrap/releases)
 
 解压后包含如下文件，右键`install.bat`后点击`以管理员身份运行`，此时便会自动安装补丁
 
@@ -58,7 +57,7 @@
 
 如果显示 `Wrapper state`显示`未安装`或者显示有 `[not supported]`说明补丁的配置文件没有此时电脑对应的版本配置，我们需要下载新的配置文件
 
-最新配置文件下载连接：[[rdpwrap.ini](https://github.com/sebaxakerhtc/rdpwrap.ini/blob/master/rdpwrap.ini)](https://github.com/sebaxakerhtc/rdpwrap.ini/blob/master/rdpwrap.ini)
+最新配置文件下载连接：[rdpwrap.ini](https://github.com/sebaxakerhtc/rdpwrap.ini/blob/master/rdpwrap.ini)
 
 使用文本编辑器打开 `C:\Program Files\RDP Wrapper\rdpwrap.ini` 文件，将里面的内容替换为上述配置文件的内容
 
@@ -111,3 +110,4 @@
 远程桌面启动脚本和在本地启动脚本是一样的操作，这里不再赘述
 
 值得注意的是，启动脚本以后不能关闭远程桌面，远程桌面可以最小化，但是不能断开连接，否则可能无法正常运行！
+
