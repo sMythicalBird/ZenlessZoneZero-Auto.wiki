@@ -13,7 +13,7 @@
 
 3. 创建新用户
 
-   ![image-20240717202047132](https://hermes981128.oss-cn-shanghai.aliyuncs.com/ImageBed/image-20240717202047132.png)
+![image](https://github.com/user-attachments/assets/2810f67a-8f11-4180-a3f5-d75fb67abb35)
 
 4. 添加远程桌面用户，打开`设置`-`系统`-`远程桌面`，点击`选择可远程访问这台电脑的用户`，将刚才新建的用户添加进去
 
