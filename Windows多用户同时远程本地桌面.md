@@ -53,13 +53,19 @@
 
 ![image](https://github.com/user-attachments/assets/cae4d308-4968-439a-a5c3-f7fca00653ce)
 
-如果显示 `Wrapper state`显示`未安装`或者显示有 `[not supported]`说明补丁的配置文件没有此时电脑对应的版本配置，我们需要下载新的配置文件
+如果显示 `Wrapper state`显示`未安装`或者显示有 `[not supported]`说明补丁的配置文件没有此时电脑对应的版本配置，我们需要更新配置文件
 
-最新配置文件下载连接：[rdpwrap.ini](https://github.com/sebaxakerhtc/rdpwrap.ini/blob/master/rdpwrap.ini)
+首先以管理员身份打开cmd，输入`net stop termservice`停掉termservice
 
-使用文本编辑器打开 `C:\Program Files\RDP Wrapper\rdpwrap.ini` 文件，将里面的内容替换为上述配置文件的内容
+![image](https://github.com/user-attachments/assets/281c017b-db4a-4b27-a19d-e44f597e1bb2)
 
-替换完成以后保存文件，此时重新打开`RDPConf.exe`文件就应该是全绿的了
+然后使用文本编辑器打开 `C:\Program Files\RDP Wrapper\rdpwrap.ini` 配置文件，将[rdpwrap.ini](https://github.com/sebaxakerhtc/rdpwrap.ini/blob/master/rdpwrap.ini)里面的内容复制到上述配置文件rdpwrap.ini里
+
+替换完成以后保存文件，此时继续在cmd里输入`net start termservice`启动termservice
+
+![image](https://github.com/user-attachments/assets/f6136cc1-7766-40f5-9fd0-c80ced08a755)
+
+此时重新打开`RDPConf.exe`文件就应该是全绿的了
 
 如果仍然有红色错误，则进入上述补丁解压后的文件夹，打开终端，输入如下命令重启服务
 
