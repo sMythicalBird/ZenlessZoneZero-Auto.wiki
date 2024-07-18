@@ -47,11 +47,11 @@
 
 解压后包含如下文件，右键`install.bat`后点击`以管理员身份运行`，此时便会自动安装补丁
 
-![image-20240717220845353](https://hermes981128.oss-cn-shanghai.aliyuncs.com/ImageBed/image-20240717220845353.png)
+![image](https://github.com/user-attachments/assets/4ff5b530-5e0d-481a-84c7-68f226496fd6)
 
 安装完成后以管理员身份运行`RDPConf.exe`查看支持情况，如果全绿那接下来的就不用看了（可能性非常低）
 
-![image-20240717221223752](https://hermes981128.oss-cn-shanghai.aliyuncs.com/ImageBed/image-20240717221223752.png)
+![image](https://github.com/user-attachments/assets/cae4d308-4968-439a-a5c3-f7fca00653ce)
 
 如果显示 `Wrapper state`显示`未安装`或者显示有 `[not supported]`说明补丁的配置文件没有此时电脑对应的版本配置，我们需要下载新的配置文件
 
