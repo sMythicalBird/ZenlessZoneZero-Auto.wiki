@@ -35,11 +35,11 @@
    2. 配置“限制连接的数量”，点击“已启用”，其中“允许的RD最大连接数”可以自己视情况而定；
    3. 配置“将远程桌面服务用户限制到单独的远程桌面服务会话”，选择：已启用；
 
-![image-20240717215930451](https://hermes981128.oss-cn-shanghai.aliyuncs.com/ImageBed/image-20240717215930451.png)
+![image](https://github.com/user-attachments/assets/7ab6f327-5bb4-4e13-a063-8ef2176b283f)
 
-![image-20240717220008460](https://hermes981128.oss-cn-shanghai.aliyuncs.com/ImageBed/image-20240717220008460.png)
+![image](https://github.com/user-attachments/assets/6e4304de-66f3-48bf-8b0c-8ef22cbcf79c)
 
-![image-20240717220056018](https://hermes981128.oss-cn-shanghai.aliyuncs.com/ImageBed/image-20240717220056018.png)
+![image](https://github.com/user-attachments/assets/6a2ab2e2-c8b9-48de-ae48-91c6540aef50)
 
 ## 安装`RDPWrap`补丁
 
