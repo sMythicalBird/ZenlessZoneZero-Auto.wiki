@@ -15,11 +15,10 @@
 
 ![image](https://github.com/user-attachments/assets/2810f67a-8f11-4180-a3f5-d75fb67abb35)
 
-4. 添加远程桌面用户，打开`设置`-`系统`-`远程桌面`，点击`选择可远程访问这台电脑的用户`，将刚才新建的用户添加进去
+4. 添加远程桌面用户，打开`设置`-`系统`-`远程桌面`，点击`远程桌面用户`，点击`添加`，将刚才新建的用户添加进去
 
-   ![image-20240717202612457](https://hermes981128.oss-cn-shanghai.aliyuncs.com/ImageBed/image-20240717202612457.png)
+![image](https://github.com/user-attachments/assets/45b3c6fc-869c-4aaf-955d-d43d914c022e)
 
-![image-20240717202854562](https://hermes981128.oss-cn-shanghai.aliyuncs.com/ImageBed/image-20240717202854562.png)
 
 ## 配置本地组策略
 
