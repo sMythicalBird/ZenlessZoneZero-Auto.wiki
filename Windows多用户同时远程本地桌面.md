@@ -4,8 +4,7 @@
 
 1. 打开`文件管理器`,右键此电脑，点击管理，打开`计算机管理`界面
 
-![image-20240717201423699](https://hermes981128.oss-cn-shanghai.aliyuncs.com/ImageBed/image-20240717201423699.png)
-![image](https://github.com/user-attachments/assets/8db871ec-9172-479b-960c-393b0940c2e9)
+![image](https://github.com/user-attachments/assets/152abe59-17a8-4ee9-a19f-27307e18321e)
 
 
 2. 打开`本地用户和组`,右键用户，在右键菜单中选择`新用户`
