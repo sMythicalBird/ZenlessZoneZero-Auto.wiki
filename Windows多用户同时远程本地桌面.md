@@ -24,11 +24,11 @@
 
 1. `Win`+`R` 打开运行窗口,输入`gpedit.msc`，打开`本地组策略编辑器`,依次选择`计算机配置` —>`管理模板`—>`Windows组件`—>`远程桌面服务`—>`连接`
 
-![image-20240717215238741](https://hermes981128.oss-cn-shanghai.aliyuncs.com/ImageBed/image-20240717215238741.png)
+![image](https://github.com/user-attachments/assets/158ccff4-1ed5-4002-b507-b7e87a54cb9c)
 
-![image-20240717215505469](https://hermes981128.oss-cn-shanghai.aliyuncs.com/ImageBed/image-20240717215505469.png)
+![image](https://github.com/user-attachments/assets/aab68806-f3cb-45f6-abcf-57f0d1847ba4)
 
-![image-20240717215559691](https://hermes981128.oss-cn-shanghai.aliyuncs.com/ImageBed/image-20240717215559691.png)
+![image](https://github.com/user-attachments/assets/d2b4df63-9e7b-40ac-90f3-dad7b7b7006f)
 
 2. 选择以下三项配置进行修改
    1. 配置“允许用户通过使用远程桌面服务进行远程连接”，选择：已启用；
