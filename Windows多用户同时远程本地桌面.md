@@ -81,33 +81,28 @@
 
 打开`远程桌面连接`,输入本地回环地址，注意不要输入`127.0.0.1`,否则会报如下错误
 
-![image-20240717222701527](https://hermes981128.oss-cn-shanghai.aliyuncs.com/ImageBed/image-20240717222701527.png)
+![image](https://github.com/user-attachments/assets/9c1856cf-2e12-456f-8910-70d6c69efd75)
 
 输入其他的回环地址如`127.0.0.2`
 
-![image-20240717222533762](https://hermes981128.oss-cn-shanghai.aliyuncs.com/ImageBed/image-20240717222533762.png)
+![image](https://github.com/user-attachments/assets/e3edcbff-69e1-4803-b0ca-0178be633cfd)
 
-输入刚才创建的新用户的用户名和密码，连接到远程客户端
+![image](https://github.com/user-attachments/assets/079606b0-20d3-4220-9a85-6dab202dc6b9)
 
-![image-20240717222804490](https://hermes981128.oss-cn-shanghai.aliyuncs.com/ImageBed/image-20240717222804490.png)
+选择刚才创建的新账户的，输入密码，连接到远程客户端
+
+![image](https://github.com/user-attachments/assets/2712ae54-1ca0-4940-b268-5407c250281f)
+
+
 
 ## 启动游戏
 
-因为安装游戏的用户不是远程连接使用的的用户，所以远程桌面的应用里是没有米哈游启动器和绝区零的，因为我们无法使用直接使用米哈游启动器启动游戏
+因为安装游戏的用户不是远程连接使用的的用户，所以远程桌面的应用里是没有米哈游启动器和绝区零的
 
-此时我们需要返回我们当前安装了绝区零的用户桌面，打开米哈游启动器，打开功能条，选择游戏设置
+直接打开游戏所在目录，找到`ZenlessZoneZero.exe`该程序，双击启动
 
-![image-20240717223354670](https://hermes981128.oss-cn-shanghai.aliyuncs.com/ImageBed/image-20240717223354670.png)
+![image](https://github.com/user-attachments/assets/63a6c9f6-35dc-47dc-b649-0f04cde4e9b5)
 
-打开游戏所在目录
-
-![image-20240717223418512](https://hermes981128.oss-cn-shanghai.aliyuncs.com/ImageBed/image-20240717223418512.png)
-
-游戏目录下有`ZenlessZoneZero.exe`该程序，复制程序所在路径
-
-![image-20240717223446809](https://hermes981128.oss-cn-shanghai.aliyuncs.com/ImageBed/image-20240717223446809.png)
-
-打开远程桌面的窗口，打开`文件资源管理器`进入到该路径，双击`ZenlessZoneZero.exe`启动即可。
 
 ## 启动脚本
 
