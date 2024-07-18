@@ -9,9 +9,7 @@
 
 2. 打开`本地用户和组`,右键用户，在右键菜单中选择`新用户`
 
-
-
-![image-20240717201827139](https://hermes981128.oss-cn-shanghai.aliyuncs.com/ImageBed/image-20240717201827139.png)
+![1721277402095](https://github.com/user-attachments/assets/6926d9bc-88fc-477c-8099-95c67caff806)
 
 3. 创建新用户
 
