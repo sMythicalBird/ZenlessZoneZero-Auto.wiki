@@ -101,5 +101,15 @@ pip install -r requirements-cpu.txt
 
 3、安装结束后就可以使用conda中的环境变量运行脚本了，详情见README
 
+4、如果电脑在此教程之前已经安装过CUDA，且运行脚本时出现以下错误
+
+![image](https://github.com/user-attachments/assets/558a0f1a-2bfc-4d89-8eba-5fcf5f0159d7)
+
+```
+pip uninstall onnxruntime-gpu
+pip install onnxruntime-gpu=1.17
+```
+
+
 
 
