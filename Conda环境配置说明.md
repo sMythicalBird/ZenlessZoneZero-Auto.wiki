@@ -107,7 +107,7 @@ pip install -r requirements-cpu.txt
 
 ```
 pip uninstall onnxruntime-gpu
-pip install onnxruntime-gpu=1.17
+pip install onnxruntime-gpu==1.17
 ```
 
 
