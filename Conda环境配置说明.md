@@ -52,13 +52,13 @@ conda activate py310
 1. 安装cudatoolkit 11.8
 
 ```
-conda install cudatoolkit==11.8
+conda install cudatoolkit=11.8
 ```
 
 2. 安装cudnn 8.9.7.29
 
 ```
-conda install cudnn==8.9.7.29
+conda install cudnn=8.9.7.29
 ```
 
 #### 2、安装gpu相关的依赖
